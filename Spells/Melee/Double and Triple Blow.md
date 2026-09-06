@@ -3,6 +3,7 @@ Double Blow:
 | Spell ID      | Targeting                              | Power | AP  | Element | Battle Spell Call |
 | ------------- | -------------------------------------- | ----- | --- | ------- | ----------------- |
 | `0x77`<br>119 | `0x6a`<br>Single<br>Always enemy party | 0     | 2   | None    | `0x49`            |
+Triple Blow
 
 | Spell ID      | Targeting                              | Power | AP  | Element | Battle Spell Call |
 | ------------- | -------------------------------------- | ----- | --- | ------- | ----------------- |
