@@ -272,17 +272,17 @@ Magic increases the third party member's intelligence while lowering the others.
 ```
 800aac30 lhu    $a1, 0x0000(s0) ; load 3rd party member's INT
 800aac34 move   $a0, $s0
-800aac38 jal    0x801654f4
+800aac38 jal    0x801654f4 ; call stat change function
 800aac3c srl    $a1, 0x01 ; divide INT by 2
 800aac40 lhu    $a1, -0x0280(s0) ; load 1st party members INT
 800aac44 addiu  $a0, $s0, -0x0280 
 800aac48 srl    $a1, 0x02 ; divide INT by 4
-800aac4c jal    0x801654f4 
+800aac4c jal    0x801654f4 ; call stat change function
 800aac50 subu   $a1, $r0, $a1 ; make the change negative
 800aac54 lhu    $a1, -0x0140(s0) ; load 2nd party member's INT
 800aac58 addiu  $a0, $s0, -0x0140
 800aac5c srl    $a1, 0x02 ; divide INT by 4
-800aac60 jal    0x801654f4
+800aac60 jal    0x801654f4 ; call stat change function
 800aac64 subu   $a1, $r0, $a1 ; make the change negative
 ```
 The code can be found at:

@@ -1,3 +1,8 @@
+
+| ID     |
+| ------ |
+| `0x52` |
+
 The Beast Spear drains 5% of the user's max HP
 ```
 801d5f70 lbu    $v1, 0x5f12(at) ; load weapon's ID

@@ -1,6 +1,6 @@
 The general table for spells can be found at at 
-- `/BIN/ETC/GAME.EMI: 0003570B` in the files
-- `0x801ca71c` in the RAM
+- `/BIN/ETC/GAME.EMI: 0003570D` in the files
+- `0x801ca70c` in the RAM
 starting with the empty spell (not to be confused with the [[Noting]] spells). Each entry in the table is 20 bytes long and can be broken down as such:
 
 | Position | Description                       | Value(s)                                        | Note                                                                               |

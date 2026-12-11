@@ -68,7 +68,7 @@ Once the button is pressed, the timer is reset to six counts before rolling for 
 801eef18 sb     $v0, 0x0009(v1) ; store countdown amount
 ```
 This code can be found at `BIN/BMAGIC/MAGIC003.EMI: 00012ad0`
-After the player breaks the sequence, the attack animation is displayed and the damage is calculated. The damage is calculated by looping the [[Melee Formula]] for (combo hit - 1) times.
+After the player breaks the sequence, the attack animation is displayed and the damage is calculated. The damage is calculated by looping the [[Melee Formula]] for (combo hit - 1) times, then multiplying the result by the loop multiplier and dividing by 10
 ```
 800a0d00 lbu    $v1, 0x0062(s3) ; load combo counter 
 800a0d04 andi   $v0, $s2, 0x00ff

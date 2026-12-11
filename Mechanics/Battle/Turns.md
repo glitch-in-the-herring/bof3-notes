@@ -266,4 +266,4 @@ BIN/BOSS/BOSS055.EMI: 00050f0c
 801dad98 sh     $v0, -0x4ab0(at) ; final priority score
 ```
 ## Extra Turns
-If a party member's AGL is greater than twice the average AGL of the enemy party, then the party member gets an extra turn.
+If a party member's AGL is greater than twice the average AGL of the enemy party and the party member's AGL is greater than the minimum AGL of the enemy party, then the party member gets an extra turn.
